@@ -1,0 +1,9 @@
+{
+  "name": "sovgate/sovgate-php",
+  "description": "Official Sovgate PHP SDK. Coming soon.",
+  "type": "library",
+  "license": "MIT",
+  "homepage": "https://sovgate.com",
+  "require": { "php": ">=7.4" },
+  "autoload": { "psr-4": { "Sovgate\\": "src/" } }
+}
